@@ -1,6 +1,6 @@
 #pragma once
 #include "ui/main_window/main_window.hpp"
-#include "docker_client.hpp"
+#include "docker_client/docker_client.hpp"
 
 class Application
 {

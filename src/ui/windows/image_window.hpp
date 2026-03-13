@@ -4,10 +4,10 @@
 #include "window.hpp"
 #include <iostream>
 #include "window_handler.hpp"
-#include "docker_client.hpp"
-#include "models/image_model.hpp"
-#include "models/image_history_model.hpp"
-#include "models/container_list_model.hpp"
+#include "docker_client/docker_client.hpp"
+#include "docker_client/models/image_model.hpp"
+#include "docker_client/models/image_history_model.hpp"
+#include "docker_client/models/container_list_model.hpp"
 #include "ui/core/async_fetcher.hpp"
 #include "ui/components/containers_table.hpp"
 

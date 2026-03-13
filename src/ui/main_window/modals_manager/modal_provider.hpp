@@ -6,7 +6,7 @@
 #include "ui/windows/image_window.hpp"
 #include "ui/windows/container_window.hpp"
 #include "ui/windows/window_handler.hpp"
-#include "docker_client.hpp"
+#include "docker_client/docker_client.hpp"
 
 namespace ui
 {

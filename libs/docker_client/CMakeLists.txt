@@ -6,15 +6,8 @@ set(APP_TARGET docker_client)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-# find_package(QT NAMES Qt6 Qt5 REQUIRED COMPONENTS Core)
-# find_package(Qt${QT_VERSION_MAJOR} REQUIRED COMPONENTS Core)
 
-# find_package(Qt5 REQUIRED COMPONENTS Widgets)
-# find_package(Qt5 REQUIRED COMPONENTS Core)
-
-include_directories(${PROJECT_SOURCE_DIR})
-
-
+# include_directories(${PROJECT_SOURCE_DIR})
 
 
 add_library(${APP_TARGET} STATIC
@@ -43,3 +36,10 @@ add_library(${APP_TARGET} STATIC
 #     $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}>
 #     $<INSTALL_INTERFACE:>
 # )
+
+target_include_directories(${APP_TARGET} 
+    PRIVATE 
+        ${CMAKE_CURRENT_SOURCE_DIR} # Чтобы внутри .hpp/.cpp писать #include "docker_client.hpp"
+    INTERFACE 
+        ${CMAKE_CURRENT_SOURCE_DIR}/.. # Чтобы в main.cpp писать #include "docker_client/docker_client.hpp"
+)

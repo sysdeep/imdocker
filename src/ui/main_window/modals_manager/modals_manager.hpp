@@ -7,7 +7,7 @@
 #include "ui/windows/container_window.hpp"
 #include "modals_storage.hpp"
 #include "modal_provider.hpp"
-#include "docker_client.hpp"
+#include "docker_client/docker_client.hpp"
 
 namespace ui
 {

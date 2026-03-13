@@ -1,7 +1,7 @@
 #pragma once
 #include <vector>
 #include "imgui.h"
-#include "models/container_list_model.hpp"
+#include "docker_client/models/container_list_model.hpp"
 
 namespace ui
 {

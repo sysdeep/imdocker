@@ -1,9 +1,9 @@
 #pragma once
 #include <vector>
-#include "session/session.hpp"
-#include "models/image_list_model.hpp"
-#include "models/image_model.hpp"
-#include "models/image_history_model.hpp"
+#include "../session/session.hpp"
+#include "../models/image_list_model.hpp"
+#include "../models/image_model.hpp"
+#include "../models/image_history_model.hpp"
 
 namespace docker
 {

@@ -2,8 +2,8 @@
 #include <string>
 #include "window.hpp"
 #include "ui/core/async_fetcher.hpp"
-#include "models/container_model.hpp"
-#include "docker_client.hpp"
+#include "docker_client/models/container_model.hpp"
+#include "docker_client/docker_client.hpp"
 #include "window_handler.hpp"
 
 namespace ui

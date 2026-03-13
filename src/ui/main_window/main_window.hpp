@@ -9,7 +9,7 @@
 #include "ui/core/drawable.hpp"
 #include "ui/main_nav/main_nav.hpp"
 #include "main_menu.hpp"
-#include "docker_client.hpp"
+#include "docker_client/docker_client.hpp"
 #include "modals_manager/modals_manager.hpp"
 
 class MainWindow

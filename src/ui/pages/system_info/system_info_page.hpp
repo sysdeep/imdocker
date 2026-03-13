@@ -1,8 +1,8 @@
 #pragma once
 #include "ui/ui_state.hpp"
 #include "ui/pages/drawable_page.hpp"
-#include "docker_client.hpp"
-#include "models/system_info.hpp"
+#include "docker_client/docker_client.hpp"
+#include "docker_client/models/system_info.hpp"
 #include <thread>
 #include <atomic>
 #include <condition_variable>

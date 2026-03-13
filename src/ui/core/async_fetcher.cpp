@@ -1,10 +1,10 @@
 #include <iostream>
 #include "async_fetcher.hpp"
-#include "models/container_model.hpp"
-#include "models/container_list_model.hpp"
-#include "models/system_info.hpp"
-#include "models/image_model.hpp"
-#include "models/image_history_model.hpp"
+#include "docker_client/models/container_model.hpp"
+#include "docker_client/models/container_list_model.hpp"
+#include "docker_client/models/system_info.hpp"
+#include "docker_client/models/image_model.hpp"
+#include "docker_client/models/image_history_model.hpp"
 
 using namespace ui;
 

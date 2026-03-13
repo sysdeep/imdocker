@@ -88,8 +88,9 @@ find_package(RapidJSON CONFIG REQUIRED)
 # include_directories(${RAPIDJSON_INCLUDE_DIRS})
 
 
-add_subdirectory(docker_client)
-include_directories(${PROJECT_SOURCE_DIR}/docker_client/)
+# my libs
+include_directories(${PROJECT_SOURCE_DIR}/libs/docker_client)   # NOTE: для #include "docker_client/docker_client.hpp" or "docker_client.hpp"
+add_subdirectory(libs/docker_client)
 
 add_executable(${APP_TARGET} ${SOURCES})
 

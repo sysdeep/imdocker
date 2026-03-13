@@ -4,8 +4,8 @@
 #include <future>
 #include "ui/pages/drawable_page.hpp"
 #include "ui/ui_state.hpp"
-#include "docker_client.hpp"
-#include "models/container_list_model.hpp"
+#include "docker_client/docker_client.hpp"
+#include "docker_client/models/container_list_model.hpp"
 #include "ui/frames/frame.hpp"
 #include "ui/icons/icons.hpp"
 #include "ui/components/containers_table.hpp"

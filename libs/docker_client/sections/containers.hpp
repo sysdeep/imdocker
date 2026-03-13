@@ -1,9 +1,9 @@
 #pragma once
 #include <vector>
 #include <optional>
-#include "session/session.hpp"
-#include "models/container_list_model.hpp"
-#include "models/container_model.hpp"
+#include "../session/session.hpp"
+#include "../models/container_list_model.hpp"
+#include "../models/container_model.hpp"
 #include "containers_filter.hpp"
 
 namespace docker
