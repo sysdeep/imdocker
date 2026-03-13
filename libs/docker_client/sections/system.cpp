@@ -1,6 +1,7 @@
-#include "system.hpp"
-#include "rapidjson/document.h"
 #include <iostream>
+#include "rapidjson/document.h"
+#include "system.hpp"
+#include "../parser/system_version_parser.hpp"
 
 using namespace docker;
 
@@ -15,4 +16,19 @@ SystemInfo System::info()
     // std::cout << res.second << std::endl;
 
     return SystemInfo::fromString(res.second);
+}
+
+SystemVersion System::version()
+{
+    std::string path = "/version";
+
+    auto res = this->session->get(path);
+
+    if (res.first == 200)
+    {
+        return parser::parseSystemVersion(res.second);
+    }
+
+    SystemVersion result;
+    return result;
 }

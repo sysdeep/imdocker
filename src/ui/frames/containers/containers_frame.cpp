@@ -47,7 +47,23 @@ void ContainersFrame::process_draw()
         this->start_update_task();
     }
 
-    ImGui::Checkbox("All?", &this->show_all);
+    ImGui::SameLine();
+
+    if (ImGui::Button("Отображать все"))
+    {
+
+        this->show_all = true;
+        start_update_task();
+    }
+    ImGui::SameLine();
+    if (ImGui::Button("Отображать только запущенные"))
+    {
+
+        this->show_all = false;
+        start_update_task();
+    }
+
+    // ImGui::Checkbox("All?", &this->show_all);
 
     // table ----------------------------------------------
     containers_table.draw(this->containers);

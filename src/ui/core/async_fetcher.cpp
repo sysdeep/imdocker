@@ -5,6 +5,7 @@
 #include "docker_client/models/system_info.hpp"
 #include "docker_client/models/image_model.hpp"
 #include "docker_client/models/image_history_model.hpp"
+#include "docker_client/models/system_version.hpp"
 
 using namespace ui;
 
@@ -79,5 +80,6 @@ void AsyncFetcher<payloadT>::start()
 template class ui::AsyncFetcher<docker::ContainerModel>;
 template class ui::AsyncFetcher<std::vector<docker::ContainerListModel>>;
 template class ui::AsyncFetcher<docker::SystemInfo>;
+template class ui::AsyncFetcher<docker::SystemVersion>;
 template class ui::AsyncFetcher<docker::ImageModel>;
 template class ui::AsyncFetcher<std::vector<docker::ImageHistoryModel>>;
